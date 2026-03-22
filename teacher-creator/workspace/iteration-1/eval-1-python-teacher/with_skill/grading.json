@@ -1,0 +1,41 @@
+{
+  "run_id": "eval-1-with_skill",
+  "eval_id": 1,
+  "eval_name": "python-teacher",
+  "configuration": "with_skill",
+  "timestamp": "2024-01-01T00:00:00Z",
+  "expectations": [
+    {
+      "text": "检查是否生成了所有必需的文件：profile.md, syllabus.md, course-progress.json, learning-progress.json",
+      "passed": true,
+      "evidence": "所有四个文件都已生成：profile.md, syllabus.md, course-progress.json, learning-progress.json"
+    },
+    {
+      "text": "profile.md 必须包含教师姓名、领域、教龄、专业背景、教学风格、人格特点、教学理念",
+      "passed": true,
+      "evidence": "profile.md 包含：姓名（李明轩）、领域（Python 编程/软件开发）、教龄（12年）、专业背景、教学风格、人格特点、教学理念"
+    },
+    {
+      "text": "syllabus.md 必须包含课程模块，零基础学生应该有 8-12 个模块",
+      "passed": true,
+      "evidence": "syllabus.md 包含 12 个模块（Module 01-12），每个模块都有学习目标、核心知识点、实践项目"
+    },
+    {
+      "text": "course-progress.json 和 learning-progress.json 必须是有效的 JSON 格式",
+      "passed": true,
+      "evidence": "两个 JSON 文件都通过了 JSON 格式验证"
+    },
+    {
+      "text": "教学风格应该体现实践导向特点",
+      "passed": true,
+      "evidence": "profile.md 中明确标注教学风格为'实践导向型'，强调'代码是敲出来的，不是看出来的'"
+    },
+    {
+      "text": "零基础学生的课程模块数量应该在 8-12 个范围内",
+      "passed": true,
+      "evidence": "课程设计了 12 个模块，符合零基础学生的需求"
+    }
+  ],
+  "overall_passed": true,
+  "pass_rate": 100
+}

@@ -1,0 +1,283 @@
+{
+  "teacherName": "陈明远",
+  "studentName": "",
+  "startDate": "2026-03-22",
+  "overallProgress": 0,
+  "currentModule": 1,
+  "modules": [
+    {
+      "id": 1,
+      "name": "Node.js 核心基础",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "命令行文件管理工具",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "Module 01 知识检测",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Express 框架与 Web 开发",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "待办事项 API（Todo API）",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "Module 02 知识检测",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "数据库设计与操作",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "博客系统数据库设计",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "Module 03 知识检测",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "认证授权与安全",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "用户认证系统",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "Module 04 知识检测",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "API 设计与最佳实践",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "API 文档化与优化",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "Module 05 知识检测",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "测试与质量保证",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "测试套件开发",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "Module 06 知识检测",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "部署与运维",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "应用部署实践",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "Module 07 知识检测",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "全栈项目实战",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "任务协作平台",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "项目答辩",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": 1,
+      "name": "M1: Node.js 入门",
+      "targetDate": "2026-03-29",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 2,
+      "name": "M2: API 开发能力",
+      "targetDate": "2026-04-12",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 3,
+      "name": "M3: 数据库能力",
+      "targetDate": "2026-04-26",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 4,
+      "name": "M4: 认证系统",
+      "targetDate": "2026-05-10",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 5,
+      "name": "M5: 工程化能力",
+      "targetDate": "2026-05-24",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 6,
+      "name": "M6: 部署能力",
+      "targetDate": "2026-05-31",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 7,
+      "name": "M7: 全栈能力",
+      "targetDate": "2026-06-21",
+      "achieved": false,
+      "achievedAt": null
+    }
+  ],
+  "studyStats": {
+    "totalTimeSpent": 0,
+    "averageWeeklyTime": 0,
+    "completedExercises": 0,
+    "completedAssessments": 0
+  },
+  "lastUpdated": "2026-03-22T00:00:00Z"
+}

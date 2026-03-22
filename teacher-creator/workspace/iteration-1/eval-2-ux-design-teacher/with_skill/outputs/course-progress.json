@@ -1,0 +1,57 @@
+{
+  "teacherName": "林悦然",
+  "totalModules": 7,
+  "generatedModules": 0,
+  "modules": [
+    {
+      "id": 1,
+      "name": "设计思维深化",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 2,
+      "name": "用户研究精通",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 3,
+      "name": "信息架构与流程设计",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 4,
+      "name": "交互设计进阶",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 5,
+      "name": "视觉系统构建",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 6,
+      "name": "设计验证与迭代",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 7,
+      "name": "独立项目实战",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    }
+  ],
+  "lastUpdated": "2026-03-22T00:00:00Z"
+}

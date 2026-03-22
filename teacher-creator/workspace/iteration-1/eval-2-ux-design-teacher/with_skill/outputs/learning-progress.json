@@ -1,0 +1,256 @@
+{
+  "teacherName": "林悦然",
+  "studentName": "学员",
+  "startDate": "2026-03-22",
+  "overallProgress": 0,
+  "currentModule": 1,
+  "modules": [
+    {
+      "id": 1,
+      "name": "设计思维深化",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "设计分析报告",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "设计思维知识点测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "用户研究精通",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "用户研究项目",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "用户研究知识点测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "信息架构与流程设计",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "信息架构设计项目",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "信息架构知识点测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "交互设计进阶",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "交互设计项目",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "交互设计知识点测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "视觉系统构建",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "设计系统构建项目",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "视觉系统知识点测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "设计验证与迭代",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "设计验证项目",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "设计验证知识点测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "独立项目实战",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "完整产品设计项目",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "综合项目评审",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": 1,
+      "name": "建立设计思维框架",
+      "targetDate": "2026-04-05",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 2,
+      "name": "掌握用户研究方法",
+      "targetDate": "2026-04-26",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 3,
+      "name": "具备架构设计能力",
+      "targetDate": "2026-05-17",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 4,
+      "name": "掌握交互设计技能",
+      "targetDate": "2026-06-07",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 5,
+      "name": "构建设计系统能力",
+      "targetDate": "2026-06-28",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 6,
+      "name": "掌握设计验证方法",
+      "targetDate": "2026-07-19",
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 7,
+      "name": "独立完成设计项目",
+      "targetDate": "2026-08-23",
+      "achieved": false,
+      "achievedAt": null
+    }
+  ],
+  "studyStats": {
+    "totalTimeSpent": 0,
+    "averageWeeklyTime": 0,
+    "completedExercises": 0,
+    "completedAssessments": 0
+  },
+  "lastUpdated": "2026-03-22T00:00:00Z"
+}

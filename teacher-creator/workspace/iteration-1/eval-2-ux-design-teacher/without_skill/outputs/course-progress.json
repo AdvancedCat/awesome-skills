@@ -1,0 +1,480 @@
+{
+  "courseInfo": {
+    "courseName": "UI/UX 设计系统课程",
+    "instructor": "Alex Chen",
+    "totalWeeks": 16,
+    "weeklyHoursMin": 5,
+    "weeklyHoursMax": 10,
+    "startDate": "2026-03-22",
+    "expectedEndDate": "2026-07-12"
+  },
+  "progress": {
+    "overallProgress": 0,
+    "currentPhase": "第一阶段：设计思维与研究基础",
+    "currentModule": "模块 1：设计思维深度解析",
+    "currentWeek": 1
+  },
+  "modules": [
+    {
+      "id": 1,
+      "name": "设计思维深度解析",
+      "phase": "第一阶段",
+      "duration": "1 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "1.1",
+          "title": "设计思维的历史与哲学",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "1.2",
+          "title": "五大阶段深度剖析",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "1.3",
+          "title": "实践练习：应用设计思维",
+          "type": "practice",
+          "duration": "2 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A1",
+          "title": "设计思维实践与反思日志",
+          "dueDate": "2026-03-29",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "用户研究方法论",
+      "phase": "第一阶段",
+      "duration": "2 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "2.1",
+          "title": "用户访谈深度技巧",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "2.2",
+          "title": "观察研究与情境调研",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "2.3",
+          "title": "问卷设计与分析",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "2.4",
+          "title": "数据分析基础",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A2",
+          "title": "用户访谈实践（3-5人）",
+          "dueDate": "2026-04-05",
+          "status": "not_started",
+          "grade": null
+        },
+        {
+          "id": "A3",
+          "title": "问卷调研设计与分析报告",
+          "dueDate": "2026-04-12",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "用户画像与场景构建",
+      "phase": "第一阶段",
+      "duration": "1 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "3.1",
+          "title": "Persona 创建方法论",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "3.2",
+          "title": "用户场景与故事板",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "3.3",
+          "title": "用户旅程地图",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A4",
+          "title": "Persona 与用户旅程地图",
+          "dueDate": "2026-04-19",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "信息架构设计",
+      "phase": "第二阶段",
+      "duration": "2 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "4.1",
+          "title": "信息架构基础理论",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "4.2",
+          "title": "内容组织方法",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "4.3",
+          "title": "导航系统设计",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "4.4",
+          "title": "搜索体验设计",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A5",
+          "title": "电商产品信息架构重设计",
+          "dueDate": "2026-05-03",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "交互设计原理",
+      "phase": "第二阶段",
+      "duration": "2 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "5.1",
+          "title": "交互设计原则",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "5.2",
+          "title": "用户行为心理",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "5.3",
+          "title": "常见交互模式",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "5.4",
+          "title": "微交互设计",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A6",
+          "title": "表单交互流程设计",
+          "dueDate": "2026-05-10",
+          "status": "not_started",
+          "grade": null
+        },
+        {
+          "id": "A7",
+          "title": "微交互设计实践",
+          "dueDate": "2026-05-17",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "UI 设计进阶",
+      "phase": "第三阶段",
+      "duration": "2 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "6.1",
+          "title": "视觉层级构建",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "6.2",
+          "title": "色彩理论与应用",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "6.3",
+          "title": "字体设计",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "6.4",
+          "title": "响应式布局",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A8",
+          "title": "移动端界面设计",
+          "dueDate": "2026-05-31",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "设计系统构建",
+      "phase": "第三阶段",
+      "duration": "2 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "7.1",
+          "title": "设计系统概述",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "7.2",
+          "title": "设计 Token",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "7.3",
+          "title": "原子设计方法论",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "7.4",
+          "title": "组件库实践",
+          "type": "practice",
+          "duration": "2 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A9",
+          "title": "设计系统构建项目",
+          "dueDate": "2026-06-14",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "原型设计",
+      "phase": "第四阶段",
+      "duration": "1 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "8.1",
+          "title": "原型设计方法论",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "8.2",
+          "title": "工具与技巧",
+          "type": "practice",
+          "duration": "2 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A10",
+          "title": "核心流程交互原型",
+          "dueDate": "2026-06-21",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "可用性测试",
+      "phase": "第四阶段",
+      "duration": "2 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [
+        {
+          "id": "9.1",
+          "title": "可用性测试类型",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "9.2",
+          "title": "测试设计",
+          "type": "theory",
+          "duration": "2 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "9.3",
+          "title": "数据分析",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        },
+        {
+          "id": "9.4",
+          "title": "问题优先级与迭代",
+          "type": "theory",
+          "duration": "1.5 小时",
+          "status": "not_started"
+        }
+      ],
+      "assignments": [
+        {
+          "id": "A11",
+          "title": "可用性测试执行与报告",
+          "dueDate": "2026-07-05",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "毕业项目",
+      "phase": "第四阶段",
+      "duration": "1 周",
+      "status": "not_started",
+      "completionPercentage": 0,
+      "lessons": [],
+      "assignments": [
+        {
+          "id": "A12",
+          "title": "完整产品设计项目",
+          "dueDate": "2026-07-12",
+          "status": "not_started",
+          "grade": null
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M1",
+      "name": "第一阶段完成",
+      "week": 4,
+      "date": "2026-04-19",
+      "status": "not_started",
+      "deliverables": ["用户研究报告", "Persona 文档", "用户旅程地图"]
+    },
+    {
+      "id": "M2",
+      "name": "第二阶段完成",
+      "week": 8,
+      "date": "2026-05-17",
+      "status": "not_started",
+      "deliverables": ["信息架构文档", "交互设计说明"]
+    },
+    {
+      "id": "M3",
+      "name": "第三阶段完成",
+      "week": 12,
+      "date": "2026-06-14",
+      "status": "not_started",
+      "deliverables": ["高保真界面设计", "设计系统文档"]
+    },
+    {
+      "id": "M4",
+      "name": "课程毕业",
+      "week": 16,
+      "date": "2026-07-12",
+      "status": "not_started",
+      "deliverables": ["完整项目作品集", "可用性测试报告", "项目演示"]
+    }
+  ]
+}

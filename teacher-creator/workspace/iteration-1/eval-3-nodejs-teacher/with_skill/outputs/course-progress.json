@@ -1,0 +1,64 @@
+{
+  "teacherName": "陈明远",
+  "totalModules": 8,
+  "generatedModules": 0,
+  "modules": [
+    {
+      "id": 1,
+      "name": "Node.js 核心基础",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 2,
+      "name": "Express 框架与 Web 开发",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 3,
+      "name": "数据库设计与操作",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 4,
+      "name": "认证授权与安全",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 5,
+      "name": "API 设计与最佳实践",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 6,
+      "name": "测试与质量保证",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 7,
+      "name": "部署与运维",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 8,
+      "name": "全栈项目实战",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    }
+  ],
+  "lastUpdated": "2026-03-22T00:00:00Z"
+}

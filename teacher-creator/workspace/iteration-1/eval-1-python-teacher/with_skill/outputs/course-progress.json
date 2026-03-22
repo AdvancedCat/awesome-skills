@@ -1,0 +1,92 @@
+{
+  "teacherName": "李明轩",
+  "totalModules": 12,
+  "generatedModules": 0,
+  "modules": [
+    {
+      "id": 1,
+      "name": "开发环境搭建与编程初识",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 2,
+      "name": "Python 编程基础",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 3,
+      "name": "数据结构基础",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 4,
+      "name": "函数与模块化编程",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 5,
+      "name": "面向对象编程",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 6,
+      "name": "文件与数据处理",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 7,
+      "name": "异常处理与调试",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 8,
+      "name": "常用标准库",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 9,
+      "name": "Web 开发入门",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 10,
+      "name": "数据库操作",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 11,
+      "name": "综合项目实战",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    },
+    {
+      "id": 12,
+      "name": "就业准备与进阶",
+      "status": "pending",
+      "generatedAt": null,
+      "filePath": null
+    }
+  ],
+  "lastUpdated": "2024-01-01T00:00:00Z"
+}

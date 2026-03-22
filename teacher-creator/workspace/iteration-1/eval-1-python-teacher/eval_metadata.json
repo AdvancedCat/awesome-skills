@@ -1,0 +1,48 @@
+{
+  "eval_id": 1,
+  "eval_name": "python-teacher",
+  "prompt": "帮我生成一个能教会我 Python 编程的专家型教师，我是完全零基础的，想职业转型做程序员，偏好实践导向的教学风格，每周可以投入 10-20 小时学习。",
+  "assertions": [
+    {
+      "name": "has_all_required_files",
+      "description": "检查是否生成了所有必需的文件：profile.md, syllabus.md, course-progress.json, learning-progress.json",
+      "type": "file_exists",
+      "expected": ["profile.md", "syllabus.md", "course-progress.json", "learning-progress.json"]
+    },
+    {
+      "name": "profile_has_teacher_info",
+      "description": "profile.md 必须包含教师姓名、领域、教龄、专业背景、教学风格、人格特点、教学理念",
+      "type": "content_check",
+      "file": "profile.md",
+      "expected_patterns": ["姓名", "领域", "教龄", "专业背景", "教学风格", "人格特点", "教学理念"]
+    },
+    {
+      "name": "syllabus_has_modules",
+      "description": "syllabus.md 必须包含课程模块，零基础学生应该有 8-12 个模块",
+      "type": "content_check",
+      "file": "syllabus.md",
+      "expected_patterns": ["Module", "学习目标", "核心知识点", "实践项目"]
+    },
+    {
+      "name": "json_files_valid",
+      "description": "course-progress.json 和 learning-progress.json 必须是有效的 JSON 格式",
+      "type": "json_valid",
+      "files": ["course-progress.json", "learning-progress.json"]
+    },
+    {
+      "name": "teaching_style_matches",
+      "description": "教学风格应该体现实践导向特点",
+      "type": "content_check",
+      "file": "profile.md",
+      "expected_patterns": ["实践"]
+    },
+    {
+      "name": "modules_for_beginner",
+      "description": "零基础学生的课程模块数量应该在 8-12 个范围内",
+      "type": "module_count",
+      "file": "syllabus.md",
+      "min": 8,
+      "max": 12
+    }
+  ]
+}

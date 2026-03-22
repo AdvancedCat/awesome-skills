@@ -1,0 +1,23 @@
+{
+  "skill_name": "teacher-creator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我生成一个能教会我 Python 编程的专家型教师，我是完全零基础的，想职业转型做程序员，偏好实践导向的教学风格，每周可以投入 10-20 小时学习。",
+      "expected_output": "生成完整的 Python 编程教师，包含 profile.md、syllabus.md、course-progress.json、learning-progress.json 四个文件，教师人设专业可信，课程大纲详尽完善。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "创建一个 UI/UX 设计教师，我有一定设计基础，想系统提升用户体验设计能力，目标是能独立完成产品设计项目，偏好深度探索的教学风格，每周可以投入 5-10 小时。",
+      "expected_output": "生成完整的 UI/UX 设计教师，包含 profile.md、syllabus.md、course-progress.json、learning-progress.json 四个文件，课程模块数量适中（5-8个），适合有基础的学习者。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "我想生成一个能教我 Node.js 后端开发的老师，我熟悉 JavaScript 前端开发，想学习后端技术来扩展技能，目标是能独立开发全栈应用，偏好严谨系统的教学风格，每周可以投入 20 小时以上。",
+      "expected_output": "生成完整的 Node.js 后端开发教师，包含 profile.md、syllabus.md、course-progress.json、learning-progress.json 四个文件，课程设计考虑学生已有 JavaScript 基础，从后端概念开始。",
+      "files": []
+    }
+  ]
+}

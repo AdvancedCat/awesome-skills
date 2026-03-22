@@ -1,0 +1,48 @@
+{
+  "eval_id": 2,
+  "eval_name": "ux-design-teacher",
+  "prompt": "创建一个 UI/UX 设计教师，我有一定设计基础，想系统提升用户体验设计能力，目标是能独立完成产品设计项目，偏好深度探索的教学风格，每周可以投入 5-10 小时。",
+  "assertions": [
+    {
+      "name": "has_all_required_files",
+      "description": "检查是否生成了所有必需的文件：profile.md, syllabus.md, course-progress.json, learning-progress.json",
+      "type": "file_exists",
+      "expected": ["profile.md", "syllabus.md", "course-progress.json", "learning-progress.json"]
+    },
+    {
+      "name": "profile_has_teacher_info",
+      "description": "profile.md 必须包含教师姓名、领域、教龄、专业背景、教学风格、人格特点、教学理念",
+      "type": "content_check",
+      "file": "profile.md",
+      "expected_patterns": ["姓名", "领域", "教龄", "专业背景", "教学风格", "人格特点", "教学理念"]
+    },
+    {
+      "name": "syllabus_has_modules",
+      "description": "syllabus.md 必须包含课程模块",
+      "type": "content_check",
+      "file": "syllabus.md",
+      "expected_patterns": ["Module", "学习目标", "核心知识点", "实践项目"]
+    },
+    {
+      "name": "json_files_valid",
+      "description": "course-progress.json 和 learning-progress.json 必须是有效的 JSON 格式",
+      "type": "json_valid",
+      "files": ["course-progress.json", "learning-progress.json"]
+    },
+    {
+      "name": "teaching_style_matches",
+      "description": "教学风格应该体现深度探索特点",
+      "type": "content_check",
+      "file": "profile.md",
+      "expected_patterns": ["深度", "探索"]
+    },
+    {
+      "name": "modules_for_intermediate",
+      "description": "有基础学生的课程模块数量应该在 5-8 个范围内",
+      "type": "module_count",
+      "file": "syllabus.md",
+      "min": 5,
+      "max": 8
+    }
+  ]
+}

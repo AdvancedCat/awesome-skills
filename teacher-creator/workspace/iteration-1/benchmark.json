@@ -1,0 +1,98 @@
+{
+  "skill_name": "teacher-creator",
+  "iteration": 1,
+  "timestamp": "2024-01-01T00:00:00Z",
+  "configurations": [
+    {
+      "name": "with_skill",
+      "description": "使用 teacher-creator skill"
+    },
+    {
+      "name": "without_skill",
+      "description": "不使用任何 skill（baseline）"
+    }
+  ],
+  "evals": [
+    {
+      "eval_id": 1,
+      "eval_name": "python-teacher",
+      "prompt": "帮我生成一个能教会我 Python 编程的专家型教师，我是完全零基础的，想职业转型做程序员，偏好实践导向的教学风格，每周可以投入 10-20 小时学习。",
+      "runs": [
+        {
+          "configuration": "with_skill",
+          "passed": true,
+          "pass_rate": 100,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        {
+          "configuration": "without_skill",
+          "passed": false,
+          "pass_rate": 83.3,
+          "assertions_passed": 5,
+          "assertions_total": 6
+        }
+      ]
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "ux-design-teacher",
+      "prompt": "创建一个 UI/UX 设计教师，我有一定设计基础，想系统提升用户体验设计能力，目标是能独立完成产品设计项目，偏好深度探索的教学风格，每周可以投入 5-10 小时。",
+      "runs": [
+        {
+          "configuration": "with_skill",
+          "passed": true,
+          "pass_rate": 100,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        {
+          "configuration": "without_skill",
+          "passed": false,
+          "pass_rate": 83.3,
+          "assertions_passed": 5,
+          "assertions_total": 6
+        }
+      ]
+    },
+    {
+      "eval_id": 3,
+      "eval_name": "nodejs-teacher",
+      "prompt": "我想生成一个能教我 Node.js 后端开发的老师，我熟悉 JavaScript 前端开发，想学习后端技术来扩展技能，目标是能独立开发全栈应用，偏好严谨系统的教学风格，每周可以投入 20 小时以上。",
+      "runs": [
+        {
+          "configuration": "with_skill",
+          "passed": true,
+          "pass_rate": 100,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        },
+        {
+          "configuration": "without_skill",
+          "passed": true,
+          "pass_rate": 100,
+          "assertions_passed": 6,
+          "assertions_total": 6
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "with_skill": {
+      "total_evals": 3,
+      "passed_evals": 3,
+      "pass_rate": 100,
+      "avg_assertion_pass_rate": 100
+    },
+    "without_skill": {
+      "total_evals": 3,
+      "passed_evals": 1,
+      "pass_rate": 33.3,
+      "avg_assertion_pass_rate": 88.9
+    },
+    "delta": {
+      "pass_rate_improvement": 66.7,
+      "assertion_pass_rate_improvement": 11.1
+    }
+  }
+}

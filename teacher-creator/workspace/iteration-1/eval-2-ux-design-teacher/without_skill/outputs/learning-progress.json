@@ -1,0 +1,192 @@
+{
+  "studentInfo": {
+    "name": "学员",
+    "startDate": "2026-03-22",
+    "targetCompletionDate": "2026-07-12",
+    "weeklyHoursCommitment": "5-10 小时",
+    "learningStyle": "深度探索型",
+    "background": "有一定设计基础",
+    "goal": "系统提升用户体验设计能力，独立完成产品设计项目"
+  },
+  "learningStats": {
+    "totalStudyHours": 0,
+    "completedAssignments": 0,
+    "totalAssignments": 12,
+    "averageGrade": null,
+    "reflectionLogsSubmitted": 0,
+    "peerReviewsCompleted": 0
+  },
+  "skillProgress": {
+    "userResearch": {
+      "level": "beginner",
+      "progress": 0,
+      "skills": {
+        "userInterviews": 0,
+        "surveyDesign": 0,
+        "dataAnalysis": 0,
+        "usabilityTesting": 0
+      }
+    },
+    "interactionDesign": {
+      "level": "beginner",
+      "progress": 0,
+      "skills": {
+        "informationArchitecture": 0,
+        "wireframing": 0,
+        "prototyping": 0,
+        "interactionPatterns": 0
+      }
+    },
+    "visualDesign": {
+      "level": "intermediate",
+      "progress": 0,
+      "skills": {
+        "visualHierarchy": 0,
+        "colorTheory": 0,
+        "typography": 0,
+        "layoutDesign": 0
+      }
+    },
+    "designSystems": {
+      "level": "beginner",
+      "progress": 0,
+      "skills": {
+        "componentDesign": 0,
+        "designTokens": 0,
+        "documentation": 0,
+        "scalability": 0
+      }
+    },
+    "designThinking": {
+      "level": "beginner",
+      "progress": 0,
+      "skills": {
+        "empathy": 0,
+        "problemDefinition": 0,
+        "ideation": 0,
+        "iteration": 0
+      }
+    }
+  },
+  "weeklyProgress": [
+    {
+      "week": 1,
+      "dateRange": "2026-03-22 - 2026-03-28",
+      "module": "设计思维深度解析",
+      "plannedHours": 6,
+      "actualHours": 0,
+      "status": "in_progress",
+      "activities": [],
+      "assignments": [
+        {
+          "id": "A1",
+          "status": "not_started",
+          "hoursSpent": 0
+        }
+      ],
+      "reflectionLog": null,
+      "instructorFeedback": null
+    }
+  ],
+  "assignmentGrades": [],
+  "reflectionLogs": [],
+  "instructorMeetings": [
+    {
+      "id": 1,
+      "date": "2026-03-29",
+      "type": "课程启动会议",
+      "status": "scheduled",
+      "notes": null
+    },
+    {
+      "id": 2,
+      "date": "2026-04-30",
+      "type": "第一阶段评审",
+      "status": "scheduled",
+      "notes": null
+    },
+    {
+      "id": 3,
+      "date": "2026-05-31",
+      "type": "第二阶段评审",
+      "status": "scheduled",
+      "notes": null
+    },
+    {
+      "id": 4,
+      "date": "2026-06-30",
+      "type": "第三阶段评审",
+      "status": "scheduled",
+      "notes": null
+    },
+    {
+      "id": 5,
+      "date": "2026-07-12",
+      "type": "毕业项目答辩",
+      "status": "scheduled",
+      "notes": null
+    }
+  ],
+  "learningGoals": {
+    "shortTerm": [
+      {
+        "goal": "掌握用户研究方法论",
+        "targetDate": "2026-04-19",
+        "status": "in_progress"
+      },
+      {
+        "goal": "完成首次用户访谈",
+        "targetDate": "2026-04-05",
+        "status": "not_started"
+      }
+    ],
+    "midTerm": [
+      {
+        "goal": "独立设计完整交互流程",
+        "targetDate": "2026-05-17",
+        "status": "not_started"
+      },
+      {
+        "goal": "构建个人设计系统",
+        "targetDate": "2026-06-14",
+        "status": "not_started"
+      }
+    ],
+    "longTerm": [
+      {
+        "goal": "独立完成产品设计项目",
+        "targetDate": "2026-07-12",
+        "status": "not_started"
+      },
+      {
+        "goal": "建立专业作品集",
+        "targetDate": "2026-07-12",
+        "status": "not_started"
+      }
+    ]
+  },
+  "feedbackHistory": [],
+  "resourcesAccessed": {
+    "books": [],
+    "articles": [],
+    "videos": [],
+    "tools": []
+  },
+  "nextActions": [
+    {
+      "action": "完成模块 1 学习内容",
+      "priority": "high",
+      "dueDate": "2026-03-28"
+    },
+    {
+      "action": "提交设计思维反思日志",
+      "priority": "high",
+      "dueDate": "2026-03-29"
+    },
+    {
+      "action": "参加课程启动会议",
+      "priority": "high",
+      "dueDate": "2026-03-29"
+    }
+  ]
+}

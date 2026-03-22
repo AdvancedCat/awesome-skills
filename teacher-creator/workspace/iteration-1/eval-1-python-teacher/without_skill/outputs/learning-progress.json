@@ -1,0 +1,165 @@
+{
+  "learnerProfile": {
+    "name": "学员",
+    "background": "零基础",
+    "goal": "职业转型为程序员",
+    "preferredStyle": "实践导向",
+    "weeklyHours": "10-20小时",
+    "startDate": "2026-03-22"
+  },
+  "currentStatus": {
+    "currentWeek": 1,
+    "currentStage": 1,
+    "currentStageName": "编程基础",
+    "overallProgress": 0,
+    "totalStudyHours": 0
+  },
+  "weeklyProgress": [
+    {
+      "week": 1,
+      "dateRange": "2026-03-22 - 2026-03-28",
+      "status": "in_progress",
+      "studyHours": {
+        "planned": 15,
+        "actual": 0
+      },
+      "dailyLog": [
+        {
+          "date": "2026-03-22",
+          "activities": [
+            {
+              "type": "course_start",
+              "description": "课程开始，准备环境搭建",
+              "duration": 0
+            }
+          ],
+          "hoursSpent": 0
+        }
+      ],
+      "completedTopics": [],
+      "completedProjects": [],
+      "completedExercises": 0,
+      "notes": "",
+      "challenges": [],
+      "achievements": []
+    }
+  ],
+  "skillAssessment": {
+    "programming": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "零基础，尚未开始学习"
+    },
+    "pythonBasics": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "未学习"
+    },
+    "dataStructures": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "未学习"
+    },
+    "functions": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "未学习"
+    },
+    "oop": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "未学习"
+    },
+    "fileHandling": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "未学习"
+    },
+    "libraries": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "未学习"
+    },
+    "projectDevelopment": {
+      "level": 0,
+      "maxLevel": 10,
+      "description": "未学习"
+    }
+  },
+  "learningMetrics": {
+    "consecutiveDays": 0,
+    "totalCodingDays": 0,
+    "averageDailyHours": 0,
+    "projectsCompleted": 0,
+    "exercisesCompleted": 0,
+    "challengesOvercome": 0,
+    "conceptsMastered": 0
+  },
+  "milestones": [
+    {
+      "id": 1,
+      "name": "完成环境搭建",
+      "week": 1,
+      "status": "not_achieved",
+      "achievedDate": null
+    },
+    {
+      "id": 2,
+      "name": "编写第一个程序",
+      "week": 1,
+      "status": "not_achieved",
+      "achievedDate": null
+    },
+    {
+      "id": 3,
+      "name": "完成第一阶段",
+      "week": 4,
+      "status": "not_achieved",
+      "achievedDate": null
+    },
+    {
+      "id": 4,
+      "name": "独立完成小型项目",
+      "week": 8,
+      "status": "not_achieved",
+      "achievedDate": null
+    },
+    {
+      "id": 5,
+      "name": "掌握函数编程",
+      "week": 12,
+      "status": "not_achieved",
+      "achievedDate": null
+    },
+    {
+      "id": 6,
+      "name": "完成第一个综合项目",
+      "week": 18,
+      "status": "not_achieved",
+      "achievedDate": null
+    },
+    {
+      "id": 7,
+      "name": "具备就业能力",
+      "week": 24,
+      "status": "not_achieved",
+      "achievedDate": null
+    }
+  ],
+  "feedbackHistory": [],
+  "adjustments": {
+    "paceAdjustments": [],
+    "contentAdjustments": [],
+    "styleAdjustments": []
+  },
+  "portfolio": {
+    "projects": [],
+    "codeSnippets": [],
+    "learningNotes": []
+  },
+  "interviewPrep": {
+    "topicsCovered": [],
+    "mockInterviews": 0,
+    "readyForInterview": false
+  }
+}

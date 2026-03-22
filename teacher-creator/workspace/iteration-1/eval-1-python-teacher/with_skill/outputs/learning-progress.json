@@ -1,0 +1,524 @@
+{
+  "teacherName": "李明轩",
+  "studentName": "",
+  "startDate": null,
+  "overallProgress": 0,
+  "currentModule": 1,
+  "modules": [
+    {
+      "id": 1,
+      "name": "开发环境搭建与编程初识",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "环境验证报告",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Python 编程基础",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "个人名片生成器",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "简易计算器",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "猜数字游戏",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "数据结构基础",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "待办事项管理器",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "学生成绩管理系统",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "通讯录程序",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "函数与模块化编程",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "数学工具函数库",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "字符串处理工具",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "重构待办事项管理器",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "面向对象编程",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "银行账户系统",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "员工管理系统",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "游戏角色系统",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "文件与数据处理",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "日志文件分析器",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "配置文件管理器",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "文件批量处理工具",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "异常处理与调试",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "健壮的计算器",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "文件处理工具增强版",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "调试练习",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "常用标准库",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "日期时间工具",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "数据验证工具",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "密码生成器",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Web 开发入门",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "个人博客",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "待办事项 Web 版",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "RESTful API 服务",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "数据库操作",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "通讯录数据库版",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "博客系统数据库版",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "数据分析存储",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模块测验",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "综合项目实战",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "在线书店系统",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "个人任务管理系统",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "项目评审",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "就业准备与进阶",
+      "status": "not_started",
+      "progress": 0,
+      "startedAt": null,
+      "completedAt": null,
+      "timeSpent": 0,
+      "notes": "",
+      "exercises": [
+        {
+          "id": 1,
+          "name": "面试题库练习",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 2,
+          "name": "作品集网站",
+          "status": "not_started",
+          "completedAt": null
+        },
+        {
+          "id": 3,
+          "name": "简历优化",
+          "status": "not_started",
+          "completedAt": null
+        }
+      ],
+      "assessments": [
+        {
+          "id": 1,
+          "name": "模拟面试",
+          "status": "not_started",
+          "score": null,
+          "completedAt": null
+        }
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "id": 1,
+      "name": "编程入门",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 2,
+      "name": "数据处理",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 3,
+      "name": "面向对象",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 4,
+      "name": "工程能力",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 5,
+      "name": "标准库掌握",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 6,
+      "name": "Web 开发",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 7,
+      "name": "项目实战",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    },
+    {
+      "id": 8,
+      "name": "就业准备",
+      "targetDate": null,
+      "achieved": false,
+      "achievedAt": null
+    }
+  ],
+  "studyStats": {
+    "totalTimeSpent": 0,
+    "averageWeeklyTime": 0,
+    "completedExercises": 0,
+    "completedAssessments": 0
+  },
+  "lastUpdated": "2024-01-01T00:00:00Z"
+}

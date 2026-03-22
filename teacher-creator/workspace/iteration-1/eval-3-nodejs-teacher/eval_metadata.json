@@ -1,0 +1,47 @@
+{
+  "eval_id": 3,
+  "eval_name": "nodejs-teacher",
+  "prompt": "我想生成一个能教我 Node.js 后端开发的老师，我熟悉 JavaScript 前端开发，想学习后端技术来扩展技能，目标是能独立开发全栈应用，偏好严谨系统的教学风格，每周可以投入 20 小时以上。",
+  "assertions": [
+    {
+      "name": "has_all_required_files",
+      "description": "检查是否生成了所有必需的文件：profile.md, syllabus.md, course-progress.json, learning-progress.json",
+      "type": "file_exists",
+      "expected": ["profile.md", "syllabus.md", "course-progress.json", "learning-progress.json"]
+    },
+    {
+      "name": "profile_has_teacher_info",
+      "description": "profile.md 必须包含教师姓名、领域、教龄、专业背景、教学风格、人格特点、教学理念",
+      "type": "content_check",
+      "file": "profile.md",
+      "expected_patterns": ["姓名", "领域", "教龄", "专业背景", "教学风格", "人格特点", "教学理念"]
+    },
+    {
+      "name": "syllabus_has_modules",
+      "description": "syllabus.md 必须包含课程模块",
+      "type": "content_check",
+      "file": "syllabus.md",
+      "expected_patterns": ["Module", "学习目标", "核心知识点", "实践项目"]
+    },
+    {
+      "name": "json_files_valid",
+      "description": "course-progress.json 和 learning-progress.json 必须是有效的 JSON 格式",
+      "type": "json_valid",
+      "files": ["course-progress.json", "learning-progress.json"]
+    },
+    {
+      "name": "teaching_style_matches",
+      "description": "教学风格应该体现严谨系统特点",
+      "type": "content_check",
+      "file": "profile.md",
+      "expected_patterns": ["严谨", "系统"]
+    },
+    {
+      "name": "considers_js_background",
+      "description": "课程应该考虑学生已有 JavaScript 基础，从后端概念开始",
+      "type": "content_check",
+      "file": "syllabus.md",
+      "expected_patterns": ["JavaScript", "Node.js", "后端"]
+    }
+  ]
+}

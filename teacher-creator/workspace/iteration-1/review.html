@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Creator Skill - 评估结果</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; color: #333; background: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        h1 { color: #2c3e50; margin-bottom: 20px; }
+        h2 { color: #34495e; margin: 20px 0 10px; border-bottom: 2px solid #3498db; padding-bottom: 5px; }
+        .tabs { display: flex; gap: 10px; margin-bottom: 20px; }
+        .tab { padding: 10px 20px; background: #fff; border: 1px solid #ddd; border-radius: 5px; cursor: pointer; }
+        .tab.active { background: #3498db; color: white; border-color: #3498db; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .summary-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-bottom: 20px; }
+        .card { background: white; border-radius: 10px; padding: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .card h3 { color: #7f8c8d; font-size: 14px; margin-bottom: 10px; }
+        .card .value { font-size: 36px; font-weight: bold; color: #2c3e50; }
+        .card.success .value { color: #27ae60; }
+        .card.warning .value { color: #f39c12; }
+        .card.danger .value { color: #e74c3c; }
+        .card .delta { font-size: 14px; margin-top: 5px; }
+        .delta.positive { color: #27ae60; }
+        .delta.negative { color: #e74c3c; }
+        .eval-item { background: white; border-radius: 10px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .eval-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+        .eval-name { font-size: 18px; font-weight: bold; }
+        .eval-prompt { background: #f8f9fa; padding: 15px; border-radius: 5px; margin-bottom: 15px; font-size: 14px; }
+        .comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .run-result { border: 1px solid #ddd; border-radius: 8px; padding: 15px; }
+        .run-result.with-skill { border-color: #3498db; }
+        .run-result.without-skill { border-color: #95a5a6; }
+        .run-result h4 { margin-bottom: 10px; display: flex; align-items: center; gap: 10px; }
+        .badge { padding: 3px 8px; border-radius: 3px; font-size: 12px; font-weight: bold; }
+        .badge.pass { background: #27ae60; color: white; }
+        .badge.fail { background: #e74c3c; color: white; }
+        .assertions { margin-top: 10px; }
+        .assertion { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; border-bottom: 1px solid #eee; font-size: 13px; }
+        .assertion:last-child { border-bottom: none; }
+        .assertion-icon { font-size: 16px; }
+        .assertion-icon.pass { color: #27ae60; }
+        .assertion-icon.fail { color: #e74c3c; }
+        .feedback-section { margin-top: 20px; padding-top: 20px; border-top: 1px solid #eee; }
+        .feedback-section textarea { width: 100%; min-height: 80px; padding: 10px; border: 1px solid #ddd; border-radius: 5px; font-size: 14px; }
+        .feedback-section button { margin-top: 10px; padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        .feedback-section button:hover { background: #2980b9; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background: #f8f9fa; font-weight: bold; }
+        .progress-bar { height: 20px; background: #ecf0f1; border-radius: 10px; overflow: hidden; }
+        .progress-fill { height: 100%; transition: width 0.3s; }
+        .progress-fill.success { background: #27ae60; }
+        .progress-fill.warning { background: #f39c12; }
+        .progress-fill.danger { background: #e74c3c; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎓 Teacher Creator Skill 评估报告</h1>
+        
+        <div class="tabs">
+            <div class="tab active" onclick="showTab('benchmark')">📊 Benchmark</div>
+            <div class="tab" onclick="showTab('outputs')">📝 输出对比</div>
+        </div>
+        
+        <div id="benchmark" class="tab-content active">
+            <h2>总体概览</h2>
+            <div class="summary-cards">
+                <div class="card success">
+                    <h3>With Skill 通过率</h3>
+                    <div class="value">100%</div>
+                    <div class="delta">3/3 测试通过</div>
+                </div>
+                <div class="card warning">
+                    <h3>Without Skill 通过率</h3>
+                    <div class="value">33.3%</div>
+                    <div class="delta">1/3 测试通过</div>
+                </div>
+                <div class="card success">
+                    <h3>提升幅度</h3>
+                    <div class="value">+66.7%</div>
+                    <div class="delta positive">▲ 使用 skill 显著提升通过率</div>
+                </div>
+                <div class="card">
+                    <h3>断言通过率提升</h3>
+                    <div class="value">+11.1%</div>
+                    <div class="delta positive">▲ 100% vs 88.9%</div>
+                </div>
+            </div>
+            
+            <h2>详细结果</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>测试用例</th>
+                        <th>With Skill</th>
+                        <th>Without Skill</th>
+                        <th>差异</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Python 教师（零基础）</td>
+                        <td><span class="badge pass">PASS 100%</span></td>
+                        <td><span class="badge fail">FAIL 83.3%</span></td>
+                        <td class="delta positive">+16.7%</td>
+                    </tr>
+                    <tr>
+                        <td>UX 设计教师（有基础）</td>
+                        <td><span class="badge pass">PASS 100%</span></td>
+                        <td><span class="badge fail">FAIL 83.3%</span></td>
+                        <td class="delta positive">+16.7%</td>
+                    </tr>
+                    <tr>
+                        <td>Node.js 教师（前端背景）</td>
+                        <td><span class="badge pass">PASS 100%</span></td>
+                        <td><span class="badge pass">PASS 100%</span></td>
+                        <td>0%</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h2>关键发现</h2>
+            <div class="card">
+                <h3>✅ Skill 的优势</h3>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li><strong>格式一致性</strong>：使用 skill 的输出严格遵循 SKILL.md 规定的 Module 格式</li>
+                    <li><strong>模块数量合理</strong>：根据学生基础自动调整模块数量（零基础 12 个，有基础 7 个）</li>
+                    <li><strong>教学风格匹配</strong>：准确根据用户偏好设置教学风格</li>
+                    <li><strong>文件结构完整</strong>：所有四个必需文件都按规范生成</li>
+                </ul>
+            </div>
+            
+            <div class="card" style="margin-top: 20px;">
+                <h3>⚠️ Baseline 的问题</h3>
+                <ul style="margin-left: 20px; margin-top: 10px;">
+                    <li><strong>格式不统一</strong>：部分输出按"周"组织而非"Module"格式</li>
+                    <li><strong>结构不一致</strong>：profile.md 格式与规范不完全匹配</li>
+                    <li><strong>模块数量偏差</strong>：没有根据学生基础调整模块数量</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div id="outputs" class="tab-content">
+            <div class="eval-item">
+                <div class="eval-header">
+                    <span class="eval-name">Eval 1: Python 教师（零基础）</span>
+                </div>
+                <div class="eval-prompt">
+                    <strong>提示词：</strong>帮我生成一个能教会我 Python 编程的专家型教师，我是完全零基础的，想职业转型做程序员，偏好实践导向的教学风格，每周可以投入 10-20 小时学习。
+                </div>
+                <div class="comparison">
+                    <div class="run-result with-skill">
+                        <h4>🧠 With Skill <span class="badge pass">PASS</span></h4>
+                        <p><strong>教师：</strong>李明轩，12年教龄，实践导向型</p>
+                        <p><strong>模块数：</strong>12 个 Module</p>
+                        <p><strong>格式：</strong>严格遵循 SKILL.md 格式</p>
+                        <div class="assertions">
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 所有必需文件已生成</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> profile.md 包含所有必需字段</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> syllabus.md 包含 Module 格式</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> JSON 文件格式有效</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 教学风格匹配（实践导向）</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 模块数量合理（12个）</div>
+                        </div>
+                    </div>
+                    <div class="run-result without-skill">
+                        <h4>🤖 Without Skill <span class="badge fail">FAIL</span></h4>
+                        <p><strong>教师：</strong>李明远，12年经验，实践导向</p>
+                        <p><strong>模块数：</strong>24 周（非 Module 格式）</p>
+                        <p><strong>格式：</strong>按周组织，非 Module 格式</p>
+                        <div class="assertions">
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 所有必需文件已生成</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> profile.md 包含必需字段（格式略有不同）</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> syllabus.md 包含课程内容</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> JSON 文件格式有效</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 教学风格匹配</div>
+                            <div class="assertion"><span class="assertion-icon fail">✗</span> 模块格式不符合规范（按周而非 Module）</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feedback-section">
+                    <label><strong>反馈意见：</strong></label>
+                    <textarea placeholder="请输入您对这个测试结果的反馈..."></textarea>
+                </div>
+            </div>
+            
+            <div class="eval-item">
+                <div class="eval-header">
+                    <span class="eval-name">Eval 2: UX 设计教师（有基础）</span>
+                </div>
+                <div class="eval-prompt">
+                    <strong>提示词：</strong>创建一个 UI/UX 设计教师，我有一定设计基础，想系统提升用户体验设计能力，目标是能独立完成产品设计项目，偏好深度探索的教学风格，每周可以投入 5-10 小时。
+                </div>
+                <div class="comparison">
+                    <div class="run-result with-skill">
+                        <h4>🧠 With Skill <span class="badge pass">PASS</span></h4>
+                        <p><strong>教师：</strong>林悦然，12年教龄，深度探索型</p>
+                        <p><strong>模块数：</strong>7 个 Module</p>
+                        <p><strong>格式：</strong>严格遵循 SKILL.md 格式</p>
+                        <div class="assertions">
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 所有必需文件已生成</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> profile.md 包含所有必需字段</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> syllabus.md 包含 Module 格式</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> JSON 文件格式有效</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 教学风格匹配（深度探索）</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 模块数量合理（7个，适合有基础学生）</div>
+                        </div>
+                    </div>
+                    <div class="run-result without-skill">
+                        <h4>🤖 Without Skill <span class="badge fail">FAIL</span></h4>
+                        <p><strong>教师：</strong>Alex Chen，15年经验，深度探索型</p>
+                        <p><strong>模块数：</strong>16 周（非 Module 格式）</p>
+                        <p><strong>格式：</strong>按周组织，非 Module 格式</p>
+                        <div class="assertions">
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 所有必需文件已生成</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> profile.md 包含必需字段</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> syllabus.md 包含课程内容</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> JSON 文件格式有效</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 教学风格匹配</div>
+                            <div class="assertion"><span class="assertion-icon fail">✗</span> 模块格式不符合规范</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feedback-section">
+                    <label><strong>反馈意见：</strong></label>
+                    <textarea placeholder="请输入您对这个测试结果的反馈..."></textarea>
+                </div>
+            </div>
+            
+            <div class="eval-item">
+                <div class="eval-header">
+                    <span class="eval-name">Eval 3: Node.js 教师（前端背景）</span>
+                </div>
+                <div class="eval-prompt">
+                    <strong>提示词：</strong>我想生成一个能教我 Node.js 后端开发的老师，我熟悉 JavaScript 前端开发，想学习后端技术来扩展技能，目标是能独立开发全栈应用，偏好严谨系统的教学风格，每周可以投入 20 小时以上。
+                </div>
+                <div class="comparison">
+                    <div class="run-result with-skill">
+                        <h4>🧠 With Skill <span class="badge pass">PASS</span></h4>
+                        <p><strong>教师：</strong>陈明远，12年教龄，严谨系统型</p>
+                        <p><strong>模块数：</strong>8 个 Module</p>
+                        <p><strong>格式：</strong>严格遵循 SKILL.md 格式</p>
+                        <div class="assertions">
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 所有必需文件已生成</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> profile.md 包含所有必需字段</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> syllabus.md 包含 Module 格式</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> JSON 文件格式有效</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 教学风格匹配（严谨系统）</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 考虑 JavaScript 背景</div>
+                        </div>
+                    </div>
+                    <div class="run-result without-skill">
+                        <h4>🤖 Without Skill <span class="badge pass">PASS</span></h4>
+                        <p><strong>教师：</strong>陈远航，10年+经验，严谨系统型</p>
+                        <p><strong>模块数：</strong>12 周</p>
+                        <p><strong>格式：</strong>按周组织</p>
+                        <div class="assertions">
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 所有必需文件已生成</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> profile.md 包含必需字段</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> syllabus.md 包含课程内容</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> JSON 文件格式有效</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 教学风格匹配</div>
+                            <div class="assertion"><span class="assertion-icon pass">✓</span> 考虑 JavaScript 背景</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feedback-section">
+                    <label><strong>反馈意见：</strong></label>
+                    <textarea placeholder="请输入您对这个测试结果的反馈..."></textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(el => el.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
