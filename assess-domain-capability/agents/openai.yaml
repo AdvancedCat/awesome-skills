@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Capability Assessment"
+  short_description: "Source-backed skill diagnostics"
+  default_prompt: "Use $assess-domain-capability to create a job-readiness self-assessment for AI Agent application development."
